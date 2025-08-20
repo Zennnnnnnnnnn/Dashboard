@@ -23,4 +23,4 @@ This project focuses on developing an **Early Game Analytics Dashboard** for Lea
   - **Win Rate**: Despite Blue's advantages, **Red** performs better overall, with a higher win rate.
 
 ## Dashboard Screenshot
-![Summoner's Dashboard Screenshot](dashboard.png)
+![Summoner's Dashboard Screenshot](Overall.png)
